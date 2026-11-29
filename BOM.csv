@@ -1,0 +1,16 @@
+Part,Type,Quantity,Unit price (GBP),Line total (GBP),Link,Vendor,Funding,Notes
+XIAO ESP32-S3 SENSE,Part,1,19.40,23.30,https://thepihut.com/products/seeed-studio-xiao-esp32s3-sense?variant=54885426889089&country=GB&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=22549809780&gbraid=0AAAAADfQ4GFYbiEX9bS1sxMaRmnjSP70k&gclid=CjwKCAiAt6_YBhA7EiwAeGntHBipVqS42udL1vPbTPic17TpPhLvGz-YIy5xF6CrvbYDdRH_gl6RPxoC-XIQAvD_BwE,The Pi Hut,Grant,cheapest vendor in the UK (because of excess shipping cost from others)
+Radio Master T8L (ExpressLRS M2),Part,1,34.99,34.99,https://www.flyingtech.co.uk/product/radiomaster-t8l-radio-controller-2-4g-elrs-m2/,Flying Tech,Paying myself,radio transimitter
+Radiomaster RP2 V2 ExpressLRS 2.4ghz Nano Receiver,Part,1,18.99,18.99,https://www.unmannedtechshop.co.uk/products/radiomaster-rp2-v2-expresslrs-2-4ghz-nano-receiver?variant=56578323644797,Unmanned Tech UK,Grant,radio reciever
+HGLRC SPECTER 1003 10000KV Brushless Motor,Part,1,8.99,8.99,https://www.unmannedtechshop.co.uk/products/hglrc-specter-1003-10000kv-brushless-motor?_pos=1&_sid=d37a4481a&_ss=r,Unmanned Tech UK,Grant,motor for prop!
+HQ Ultralight Whoop Prop 40MMx2(1.6X1.2) (2CW+2CCW)-PC-1.5MM Shaft,Part,1,1.75,1.75,https://www.unmannedtechshop.co.uk/products/hq-ultralight-whoop-prop-40mmx21-6x1-2-2cw-2ccw-pc-1-5mm-shaft,Unmanned Tech UK,Grant,propellors
+AGFRC XR-4A 4A 1S BLHeli_S ESC,Part,1,6.89,6.89,https://www.agf-rc.com/xr-4a-1s-lipo-brushless-esc-blhelis-electronic-speed-controller-for-fpv-drone-p3001981.html,AGFRC,Grant,ESC to control the brushless motor
+PZ-15320 14x6.2x17.9mm 1.7g Digital Sub-Micro Servo,Part,2,4.49,13.35,https://www.zyhobby.com/products/6pcs-pz-15320-14x62x179mm-17g-digital-sub-micro-servo-for-rc-airplane-model?VariantsId=12794,ZY Hobby,Grant,servos to control the rc plane
+DogCom 1S 450mAh 120C HV BT2.0 LiPo Battery,Part,2,2.95,5.90,https://www.unmannedtechshop.co.uk/products/dogcom-1s-450mah-120c-hv-bt2-0-lipo-battery?_pos=1&_sid=9f894b0f7&_ss=r,Unmanned Tech UK,Grant,lipo battery
+BETAFPV BT2.0 U Whoop Pigtail,Part,1,5.20,5.20,https://yourfpv.co.uk/product/betafpv-bt2-0-u-whoop-pigtail-6-pcs/,Your FPV,Grant,connect the xiao to the battery
+Silicone Wire 2m (1m Red and 1m Black),Part,1,4.49,4.49,https://www.unmannedtechshop.co.uk/products/silicone-wire-2m-1m-red-and-1m-black?variant=56578269249917,Unmanned Tech UK,Grant,wire to solder
+DroneBuildr Heat-Shrink Tube Pack (12 pcs),Part,2,0.12,0.24,https://www.unmannedtechshop.co.uk/products/dronebuildr-heat-shrink-tube-pack-12-pcs,Unmanned Tech UK,Grant,heatshrink to prevent shorts
+Frame,3D printed,1,,,,,Grant,
+Unmanned Tech UK Shipping,Shipping,1,7.32,7.32,,,Grant,
+Total,,,,131.41,,,,
+Grant total,,,,96.42,,,,
