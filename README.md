@@ -12,9 +12,10 @@ A fully custom RC plane enclosed in a PLA frame
 - 1103 Brushless motor
 - 2x micro servos
 - ESC
+- radio module
 - 1S lipo battery
 
-<img width="850" height="799" alt="Screenshot 2026-11-29 172533" src="https://github.com/user-attachments/assets/03c11e83-9ea2-4814-8672-89179dc2d42c" />
+<img width="1253" height="845" alt="Screenshot 2026-12-05 173813" src="https://github.com/user-attachments/assets/d0442f16-2934-4d1a-8821-4894eaca758e" />
 
 
 ## CAD
