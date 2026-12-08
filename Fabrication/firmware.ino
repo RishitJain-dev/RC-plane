@@ -10,12 +10,12 @@ static constexpr int PIN_CRSF_TX      = D6;
 
 static constexpr int SERVO_CENTER_DEG = 90;
 static constexpr int SERVO_MAX_THROW  = 35;
-static constexpr int REFLEX_DEG       = 2;    // Slight upward elevon reflex for flying wing pitch stability
+static constexpr int REFLEX_DEG       = 2;
 
 static constexpr int ESC_MIN_US       = 1000;
 static constexpr int ESC_MAX_US       = 2000;
 
-static constexpr int CH_ROLL          = 1;    // CRSF channel index (1-based: 1=Roll, 2=Pitch, 3=Throttle, 5=Arm)
+static constexpr int CH_ROLL          = 1;
 static constexpr int CH_PITCH         = 2;
 static constexpr int CH_THROTTLE      = 3;
 static constexpr int CH_ARM           = 5;
@@ -76,7 +76,6 @@ void loop() {
   float roll = rcToNorm(rollUs);
   float pitch = rcToNorm(pitchUs);
 
-  // Elevon mixing: pitch moves both surfaces together; roll moves them differentially
   float leftCmd = clampInt((int)((pitch + roll) * SERVO_MAX_THROW), -SERVO_MAX_THROW, SERVO_MAX_THROW);
   float rightCmd = clampInt((int)((pitch - roll) * SERVO_MAX_THROW), -SERVO_MAX_THROW, SERVO_MAX_THROW);
 
