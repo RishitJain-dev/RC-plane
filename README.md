@@ -20,7 +20,7 @@ A fully custom RC plane enclosed in a PLA frame
 
 ## CAD
 
-Designed in Onshape
+Designed in Onshape.
 
 Optimised for aerodynamics using Air shaper
 
