@@ -1,10 +1,6 @@
 # RC Plane
 
-A fully custom RC plane enclosed in a PLA frame
-
-<img width="937" height="448" alt="Screenshot 2026-11-29 203652" src="https://github.com/user-attachments/assets/bd8e9451-6c34-4f01-ac60-e2cd646927f0" />
-<img width="599" height="324" alt="Screenshot 2026-11-29 203639" src="https://github.com/user-attachments/assets/ae82a577-e7bb-4160-ada6-e6225876d47e" />
-
+A fully custom RC plane enclosed in a PLA 
 
 ## Electronics
 
@@ -14,6 +10,14 @@ A fully custom RC plane enclosed in a PLA frame
 - ESC
 - radio module
 - 1S lipo battery
+
+It uses a propellor ane flap system to be controlled by a radio master t8l or any express lrs controller.
+
+
+<img width="937" height="448" alt="Screenshot 2026-11-29 203652" src="https://github.com/user-attachments/assets/bd8e9451-6c34-4f01-ac60-e2cd646927f0" />
+<img width="599" height="324" alt="Screenshot 2026-11-29 203639" src="https://github.com/user-attachments/assets/ae82a577-e7bb-4160-ada6-e6225876d47e" />
+
+
 
 <img width="1253" height="845" alt="Screenshot 2026-12-05 173813" src="https://github.com/user-attachments/assets/d0442f16-2934-4d1a-8821-4894eaca758e" />
 
